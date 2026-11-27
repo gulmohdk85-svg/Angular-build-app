@@ -1,7 +1,7 @@
 name: Build angular App
 on:
    push
-   branch: [main]
+   branch:[main]
     jobs:
     build-angular app
     run-on:ubuntu-latest
