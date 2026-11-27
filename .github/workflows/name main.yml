@@ -5,12 +5,35 @@ on:
 jobs: 
     build-angular app:
     run-on: ubuntu-latest
-    steps:
-name:Use Node.js
-  uses: - name: Configure Node.js
+- name: Configure Node.js
   # You may pin to the exact commit or the version.
   # uses: pwrdrvr/configure-nodejs@d416c1c78119b25fe03ee3ef78b75af0d69b10a7
   uses: pwrdrvr/configure-nodejs@v1
+  with:
+    # Node.js version to install
+    node-version: # optional, default is 22.x
+    # Optional override for npm, yarn, or pnpm; defaults to the package manager inferred from package.json and lockfiles
+    package-manager: # optional, default is 
+    # Repository-relative directory containing package.json and lockfile
+    working-directory: # optional, default is .
+    # Optional suffix appended to the dependency cache key for namespacing
+    cache-key-suffix: # optional, default is 
+    # Default manager cache, or opt-in completed pnpm node-modules tree
+    dependency-cache: # optional, default is default
+    # Completed-tree mode: populate (probe/install/save) or restore (exact restore, never install)
+    cache-mode: # optional, default is auto
+    # Additional installation input files, newline-separated paths relative to working-directory
+    cache-inputs: # optional, default is 
+    # Cache pinned pnpm/Yarn executables unless COREPACK_HOME is caller-managed
+    cache-corepack: # optional, default is true
+    # If true, cache workspace-local Electron runtime and native-addon downloads used by lifecycle scripts
+    cache-electron: # optional, default is false
+    # If true, only checks if the dependency cache exists and skips download. Does not change save cache behavior
+    lookup-only: # optional, default is false
+    # Absolute path outside the workspace that keeps the pnpm store, Corepack home, and Electron caches between jobs on a persistent self-hosted runner; empty disables
+    persistent-store-dir: # optional, default is 
+    # Days a seeded persistent store stays warm before it is dropped and re-seeded from the dependency cache
+    persistent-store-max-age-days: # optional, default is 14
   with:
     # Node.js version to install
     node-version: # optional, default is 22.x
