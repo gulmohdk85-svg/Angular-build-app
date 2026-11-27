@@ -1,5 +1,5 @@
 name: Build angular App
-on!
+on:
    push
    branch: [main]
     jobs:
