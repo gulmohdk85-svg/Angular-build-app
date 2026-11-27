@@ -6,7 +6,7 @@ jobs:
     build-angular app:
     run-on: ubuntu-latest
     steps:
-    - name:Use Node.js
+    . name:Use Node.js
   uses: - name: Configure Node.js
   # You may pin to the exact commit or the version.
   # uses: pwrdrvr/configure-nodejs@d416c1c78119b25fe03ee3ef78b75af0d69b10a7
