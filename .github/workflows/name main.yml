@@ -6,7 +6,7 @@ jobs:
     build-angular app:
     run-on: ubuntu-latest
     steps:
-    - name:setup node.js
+    - name:setup nodejs
   uses: - name: Setup Node.js environment
   uses: actions/setup-node@v7.1.0
   with:
